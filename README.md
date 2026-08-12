@@ -33,6 +33,8 @@ We tested pulling more historical data (back to 2005-06) to see if it would impr
 - **Sports media/analysts**: back "breakout candidate" narratives with a validated model instead of gut feel.
 
 ## How to Run
+
+```bash
 pip install -r requirements.txt
 
 # 1. Pull real player stats from the NBA stats API
