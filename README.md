@@ -33,8 +33,6 @@ We tested pulling more historical data (back to 2005-06) to see if it would impr
 - **Sports media/analysts**: back "breakout candidate" narratives with a validated model instead of gut feel.
 
 ## How to Run
-
-```bash
 pip install -r requirements.txt
 
 # 1. Pull real player stats from the NBA stats API
@@ -67,7 +65,6 @@ nba-breakout-predictor/
 NBA Stats API, accessed via the open-source nba_api Python package — no proprietary or paid data. PER is approximated using PIE (Player Impact Estimate) scaled to a comparable range, since nba_api’s Advanced measure type returns PIE rather than true PER.
 
 ## Limitations
-
 	•	Small positive class (~190 breakout examples across ~2,300 player-seasons) limits how much signal the model can learn.
 	•	PIE is used as a PER stand-in, introducing some label noise.
 	•	Single-season snapshots miss trajectory signals (e.g., improvement over the prior two seasons) and off-court factors (coaching changes, injuries to teammates) that likely drive real breakouts.
